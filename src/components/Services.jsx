@@ -1,6 +1,17 @@
 export default function Services() {
   const services = [
     {
+          title: "Red Stone, Marble & Diamond Polish",
+          icon: "💎",
+          points: [
+            "Red stone & marble polishing",
+            "Diamond polishing & surface finishing",
+            "Grinding, honing & restoration",
+            "Premium shine & detailed finishing"
+          ]
+        },
+    {
+      
       title: "Interior Fitout",
       icon: "🏢",
       points: [
